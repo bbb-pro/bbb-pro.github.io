@@ -148,18 +148,35 @@ body{color:var(--ct-fg)}
 .corp-hero-sub,.corp-card p,.corp-detail-text,.corp-about-text,
 .post-meta,.card-meta,.time,.site-info,.footer-inner{color:var(--ct-fg)}
 
-/* 侧边栏 / 抽屉面板跟随主题（Butterfly 默认写死 #1f1f1f） */
-.menus_items,.menus_item,.tool,.search-result .search-result-post-item{
+/* 侧边栏 / 抽屉面板跟随主题（Butterfly 默认写死 #1f1f1f）。
+   ⚠️ 必须限定在 #sidebar 作用域内 —— .menus_items 同时用于顶部导航栏，
+   无差别覆盖会给导航菜单染上一块矩形色块。 */
+#sidebar #sidebar-menus .menus_items,
+#sidebar .menus_item,
+#sidebar .tool{
   background-color:color-mix(in srgb,var(--ct-bg) 92%,var(--ct-head))!important;
 }
-.menus_item:hover,.tool:hover{background-color:color-mix(in srgb,var(--ct-accent) 12%,var(--ct-bg))!important}
+#sidebar .menus_item:hover,
+#sidebar .tool:hover,
+#sidebar #sidebar-menus .site-page:hover{background-color:color-mix(in srgb,var(--ct-accent) 12%,var(--ct-bg))!important}
 #local-search .search-dialog{background-color:var(--ct-card)!important}
 #local-search .search-dialog-title,#local-search .search-close-button{color:var(--ct-head)!important}
 #local-search .search-input-placeholder{color:var(--ct-muted)!important}
 #local-search .search-result .search-result-post-item{background-color:transparent!important}
 
-/* 顶栏遮罩跟随主题（避免固定深色割裂） */
-#page-header{background-color:color-mix(in srgb,var(--ct-bg) 88%,transparent)!important}
+/* 顶栏：#nav 是固定宽度容器，Butterfly 原生给它 rgba(255,255,255,.8) 半透明底，
+   在宽屏下会露出一块与页面底色不同的矩形色块。
+   这里改成跟随主题底色的不透明背景，色块即消失。 */
+#page-header{background-color:transparent!important}
+#page-header.not-top-img > #nav{
+  background:var(--ct-bg)!important;
+  box-shadow:0 1px 0 color-mix(in srgb,var(--ct-fg) 10%,transparent)!important;
+}
+[data-theme="dark"] #page-header.nav-fixed > #nav,
+[data-theme="dark"] #page-header.not-top-img > #nav{
+  background:var(--ct-bg)!important;
+  box-shadow:0 1px 0 rgba(255,255,255,.08)!important;
+}
 #page-header .site-title,#page-header .nav-title{color:var(--white)!important}
 
 .corp-card,.corp-detail{background:var(--ct-card);border-color:var(--corp-border)}
