@@ -5,20 +5,22 @@
   var I18N = {
     zh: {
       'site.name': '包装&物流工具箱',
-      'hero.badge': '免费 · 无需注册 · 纯前端',
+      'hero.badge': '免费，无需注册，纯前端运行',
       'hero.title': '把包装设计搬进浏览器',
-      'hero.sub': '刀模设计 · 装柜计算 · 标签打印 · Markdown，四款在线工具打开即用',
+      'hero.sub': '刀模设计、装柜计算、标签打印与 Markdown 编辑，四款在线工具打开即用',
       'hero.enter': '进入工具箱',
       'hero.news': '查看动态',
       'products.title': '产品矩阵',
       'details.title': '工具详解',
-      'about.link': '了解本站与联系方式 →',
+      'about.link': '了解本站与联系方式',
       'news.title': '最新动态',
-      'news.more': '查看全部 →',
-      'card.use': '立即使用 →',
+      'news.more': '查看全部',
+      'card.use': '打开工具',
       'search': '搜索',
       'search.placeholder': '搜索文章...',
       'post.back_home': '返回首页',
+      'a11y.skip': '跳到主要内容',
+      'theme.shuffle': '换一套主题',
       'footer.framework': '框架',
       'footer.theme': '主题',
       'footer.custom': '热爱可抵岁月漫长',
@@ -33,20 +35,22 @@
     },
     en: {
       'site.name': 'Packaging & Logistics Toolbox',
-      'hero.badge': 'Free · No Sign-up · Pure Frontend',
+      'hero.badge': 'Free, no sign-up, runs in your browser',
       'hero.title': 'Move Packaging Design into the Browser',
-      'hero.sub': 'DieCut · Load Planning · Label Printing · Markdown — four online tools, ready to use',
+      'hero.sub': 'DieCut, load planning, label printing and Markdown editing — four online tools, ready to use',
       'hero.enter': 'Enter Toolbox',
       'hero.news': 'Latest Updates',
       'products.title': 'Products',
       'details.title': 'Tool details',
-      'about.link': 'About this site & contact →',
+      'about.link': 'About this site and contact',
       'news.title': 'Latest',
-      'news.more': 'View All →',
-      'card.use': 'Use Now →',
+      'news.more': 'View all',
+      'card.use': 'Open tool',
       'search': 'Search',
       'search.placeholder': 'Search articles...',
       'post.back_home': 'Back to Home',
+      'a11y.skip': 'Skip to main content',
+      'theme.shuffle': 'Shuffle theme',
       'footer.framework': 'Framework',
       'footer.theme': 'Theme',
       'footer.custom': 'Love outlasts the long years',
@@ -74,7 +78,7 @@
   };
 
   var STORE = 'siteLang';
-  var VERSION = '20261110';
+  var VERSION = '20261203';
 
   function getLang() { return localStorage.getItem(STORE) === 'en' ? 'en' : 'zh'; }
   function dict(lang) { return I18N[lang] || I18N.zh; }

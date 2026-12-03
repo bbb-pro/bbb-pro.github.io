@@ -1,0 +1,64 @@
+:root{--corp-accent:#2563eb;--corp-accent-weak:rgba(37,99,235,.08);--corp-border:rgba(15,23,42,.08);--corp-muted:#64748b;--hero-halo:rgba(37,99,235,.10);--hero-flute:rgba(15,23,42,.06)}
+[data-theme=dark]{--corp-accent:#7cabf8;--corp-accent-weak:rgba(124,171,248,.12);--corp-border:rgba(255,255,255,.1);--corp-muted:#94a3b8;--hero-halo:rgba(124,171,248,.14);--hero-flute:rgba(255,255,255,.05)}
+.corp-home{max-width:1100px;margin:0 auto;padding:0 20px}
+.corp-hero{position:relative;overflow:hidden;text-align:center;padding:88px 12px 56px}
+.corp-hero-bg{position:absolute;inset:0;z-index:0;pointer-events:none}
+.corp-hero-bg::before{content:"";position:absolute;left:50%;top:44%;width:720px;height:460px;transform:translate(-50%,-50%);background:radial-gradient(closest-side,var(--hero-halo),transparent)}
+.corp-hero-bg::after{content:"";position:absolute;left:0;right:0;bottom:0;height:54%;background:repeating-linear-gradient(to bottom,var(--hero-flute) 0 2px,transparent 2px 10px);-webkit-mask-image:linear-gradient(to top,#000,transparent);mask-image:linear-gradient(to top,#000,transparent);opacity:.6}
+.corp-hero-badge,.corp-hero-title,.corp-hero-sub,.corp-hero-actions{position:relative;z-index:1}
+.corp-hero-badge{display:inline-block;padding:5px 16px;border:1px solid var(--corp-accent);border-radius:999px;color:var(--corp-accent);font-size:14px;margin-bottom:20px}
+.corp-hero-title{font-size:42px;line-height:1.25;margin:0 0 16px;color:var(--text-highlight-color)}
+.corp-hero-sub{font-size:17px;color:var(--corp-muted);margin:0 0 30px}
+.corp-hero-actions{display:flex;gap:14px;justify-content:center}
+.corp-btn{display:inline-block;padding:10px 28px;border-radius:999px;font-size:15px}
+.corp-btn.primary{background:var(--corp-accent);color:#fff}
+[data-theme=dark] .corp-btn.primary{color:#0b1220}
+.corp-btn.ghost{border:1px solid var(--corp-border);color:var(--font-color)}
+.corp-products,.corp-details,.corp-news{padding:36px 0}
+.corp-details-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.corp-detail{background:var(--card-bg);border:1px solid var(--corp-border);border-radius:14px;padding:22px 20px}
+.corp-detail-title{font-size:16px;margin:0 0 10px;color:var(--text-highlight-color)}
+.corp-detail-text{font-size:13.5px;line-height:1.9;color:var(--font-color);opacity:.86;margin:0}
+.corp-about{margin-top:22px;padding:22px 24px;border:1px dashed var(--corp-border);border-radius:14px}
+.corp-about-text{font-size:14px;line-height:1.9;color:var(--corp-muted);margin:0 0 12px}
+.corp-about-link{font-size:14px;font-weight:600;color:var(--corp-accent)}
+.corp-section-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:20px}
+.corp-section-title{font-size:24px;margin:0;color:var(--text-highlight-color)}
+.corp-more{font-size:14px;color:var(--corp-accent)}
+.corp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.corp-card{display:block;background:var(--card-bg);border:1px solid var(--corp-border);border-radius:14px;padding:24px 20px;transition:transform .25s,box-shadow .25s}
+.corp-card:hover{transform:translateY(-4px);box-shadow:var(--card-hover-box-shadow)}
+.corp-card-icon{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:10px;background:var(--corp-accent-weak);color:var(--corp-accent);font-size:20px;margin-bottom:14px}
+.corp-card h3{font-size:17px;margin:0 0 6px;color:var(--text-highlight-color)}
+.corp-card p{font-size:13.5px;color:var(--corp-muted);margin:0 0 12px}
+.corp-card-link{font-size:13px;color:var(--corp-accent)}
+.corp-news-item{display:flex;align-items:center;gap:16px;padding:15px 8px;border-bottom:1px solid var(--corp-border);color:var(--font-color)}
+.corp-news-item time{font-size:14px;color:var(--corp-muted);flex-shrink:0}
+.corp-news-title{flex:1;font-size:15.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.corp-news-item i{color:var(--corp-muted)}
+#body-wrap.type-corphome .layout{max-width:1240px}
+#body-wrap.type-corphome #site-info,#body-wrap.type-corphome #scroll-down{display:none}
+
+/* ---- 无障碍：跳转链接（默认隐藏在视口外，聚焦时出现） ---- */.skip-to-content{position:absolute;left:-9999px;top:0;z-index:9999;padding:10px 18px;background:var(--corp-accent);color:#fff;font-size:14px;font-weight:600;border-radius:0 0 8px 0;text-decoration:none}
+.skip-to-content:focus{left:0;outline:2px solid var(--corp-accent);outline-offset:2px}
+
+/* ---- 无障碍：键盘焦点环（只在键盘导航时出现，不影响鼠标点击） ---- */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--corp-accent);outline-offset:3px;border-radius:4px}
+
+/* ---- 无障碍：正文行长控制在 80 字符以内（中文字符按 2 倍宽度估算） ---- */
+.corp-detail-text,.corp-about-text{max-width:64ch}
+
+/* ---- 无障碍：尊重系统的「减少动态效果」偏好 ---- */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+@media screen and (max-width:900px){.corp-grid{grid-template-columns:repeat(2,1fr)}.corp-details-grid{grid-template-columns:1fr}.corp-hero-title{font-size:32px}}
+@media screen and (max-width:520px){.corp-grid{grid-template-columns:1fr}.corp-hero{padding:52px 8px 36px}.corp-hero-title{font-size:27px}.corp-hero-sub{font-size:15px}}
+
+/* ---- 主题切换条（页脚） ---- */
+.corp-theme-bar{display:flex;align-items:center;justify-content:center;gap:14px;padding:20px 0 4px;margin-top:10px}
+.corp-theme-btn{display:inline-flex;align-items:center;gap:8px;padding:7px 18px;border:1px solid var(--corp-border);border-radius:999px;background:transparent;color:var(--corp-accent);font-size:13px;font-weight:600;cursor:pointer;transition:border-color .2s,background .2s}
+.corp-theme-btn:hover{border-color:var(--corp-accent);background:var(--corp-accent-weak)}
+.corp-theme-btn::before{content:"\f0c8";font-family:"Font Awesome 6 Free","Font Awesome 6 Pro","Font Awesome 5 Pro","Font Awesome 5 Free","Font Awesome 6 Brands","Font Awesome 5 Brands";font-weight:900;font-size:12px}
+.corp-theme-name{font-size:12.5px;color:var(--corp-muted);font-variant-numeric:tabular-nums}
+@media screen and (max-width:520px){.corp-theme-bar{flex-direction:column;gap:8px}}

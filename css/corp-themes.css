@@ -1,0 +1,174 @@
+/* ==========================================================================
+   10 套随机主题（theme-factory 配色）
+   --------------------------------------------------------------------------
+   由 <head> 内联脚本随机挑选，写到 <html data-corp-theme="xxx">，
+   这里按属性选择器提供对应的 CSS 变量。
+
+   变量分工：
+     --ct-bg        页面底色（覆盖 #web_bg 的 inline style）
+     --ct-card      卡片底色
+     --ct-fg        正文色
+     --ct-head      标题色
+     --ct-muted     次要文字色
+     --ct-accent    主强调色
+     --ct-accent-2  次强调色
+   其余 --corp-* 变量沿用 corp-home.css 的定义，这里只做映射。
+
+   深浅两套：浅色用 [data-corp-theme=...]，深色用 [data-theme=dark][data-corp-theme=...]
+   ========================================================================== */
+
+/* ---------- 浅色模式 ---------- */
+[data-corp-theme="arctic-frost"]{
+  --ct-bg:#fafafa;--ct-card:#ffffff;--ct-fg:#2c3338;--ct-head:#1a2332;--ct-muted:#6b7280;
+  --ct-accent:#4a6fa5;--ct-accent-2:#d4e4f7;
+}
+[data-corp-theme="botanical-garden"]{
+  --ct-bg:#f5f3ed;--ct-card:#ffffff;--ct-fg:#33372e;--ct-head:#2d3a29;--ct-muted:#6b7166;
+  --ct-accent:#4a7c59;--ct-accent-2:#f9a620;
+}
+[data-corp-theme="desert-rose"]{
+  --ct-bg:#f7efe9;--ct-card:#fffdfc;--ct-fg:#4a3f3a;--ct-head:#5d2e46;--ct-muted:#8a7a72;
+  --ct-accent:#b87d6d;--ct-accent-2:#5d2e46;
+}
+[data-corp-theme="forest-canopy"]{
+  --ct-bg:#faf9f6;--ct-card:#ffffff;--ct-fg:#3a4038;--ct-head:#2d4a2b;--ct-muted:#6f7569;
+  --ct-accent:#3d6b3a;--ct-accent-2:#a4ac86;
+}
+[data-corp-theme="golden-hour"]{
+  --ct-bg:#f5efe6;--ct-card:#fffdf9;--ct-fg:#4a403a;--ct-head:#3c322c;--ct-muted:#7d7267;
+  --ct-accent:#c1666b;--ct-accent-2:#f4a900;
+}
+[data-corp-theme="midnight-galaxy"]{
+  --ct-bg:#f4f2f8;--ct-card:#ffffff;--ct-fg:#3d3850;--ct-head:#2b1e3e;--ct-muted:#756e88;
+  --ct-accent:#5a4a9c;--ct-accent-2:#a490c2;
+}
+[data-corp-theme="modern-minimalist"]{
+  --ct-bg:#ffffff;--ct-card:#f7f8f9;--ct-fg:#3d444c;--ct-head:#21262b;--ct-muted:#6e7680;
+  --ct-accent:#36454f;--ct-accent-2:#708090;
+}
+[data-corp-theme="ocean-depths"]{
+  --ct-bg:#f1faee;--ct-card:#ffffff;--ct-fg:#1a2332;--ct-head:#12202c;--ct-muted:#5f7180;
+  --ct-accent:#2d8b8b;--ct-accent-2:#a8dadc;
+}
+[data-corp-theme="sunset-boulevard"]{
+  --ct-bg:#fdf6ee;--ct-card:#ffffff;--ct-fg:#3d3a42;--ct-head:#264653;--ct-muted:#7c7276;
+  --ct-accent:#c94f30;--ct-accent-2:#e9c46a;
+}
+[data-corp-theme="tech-innovation"]{
+  --ct-bg:#f7f9fc;--ct-card:#ffffff;--ct-fg:#1e2a36;--ct-head:#0f1620;--ct-muted:#64748b;
+  --ct-accent:#0066ff;--ct-accent-2:#00b8d4;
+}
+
+/* ---------- 深色模式（每套的深色变体） ---------- */
+[data-theme="dark"][data-corp-theme="arctic-frost"]{
+  --ct-bg:#12161c;--ct-card:#1a2029;--ct-fg:#d5dae1;--ct-head:#e8edf3;--ct-muted:#8b95a3;
+  --ct-accent:#7fa3d6;--ct-accent-2:#2a3644;
+}
+[data-theme="dark"][data-corp-theme="botanical-garden"]{
+  --ct-bg:#161a14;--ct-card:#1e241c;--ct-fg:#dfe3d9;--ct-head:#eef1e9;--ct-muted:#8b9384;
+  --ct-accent:#7bb08e;--ct-accent-2:#d99a3e;
+}
+[data-theme="dark"][data-corp-theme="desert-rose"]{
+  --ct-bg:#1d1518;--ct-card:#271d21;--ct-fg:#e6dcd7;--ct-head:#f0e6e2;--ct-muted:#a08e87;
+  --ct-accent:#d09a8a;--ct-accent-2:#a8617f;
+}
+[data-theme="dark"][data-corp-theme="forest-canopy"]{
+  --ct-bg:#141813;--ct-card:#1c231b;--ct-fg:#dde2d6;--ct-head:#eef1e8;--ct-muted:#8b9384;
+  --ct-accent:#8fbd8b;--ct-accent-2:#7d8471;
+}
+[data-theme="dark"][data-corp-theme="golden-hour"]{
+  --ct-bg:#1c1815;--ct-card:#262019;--ct-fg:#e8dfd2;--ct-head:#f2ece1;--ct-muted:#9c9184;
+  --ct-accent:#d98a90;--ct-accent-2:#e8b63f;
+}
+[data-theme="dark"][data-corp-theme="midnight-galaxy"]{
+  --ct-bg:#2b1e3e;--ct-card:#352748;--ct-fg:#e6e6fa;--ct-head:#f0ecfa;--ct-muted:#b9b3cc;
+  --ct-accent:#a490c2;--ct-accent-2:#6b5fa8;
+}
+[data-theme="dark"][data-corp-theme="modern-minimalist"]{
+  --ct-bg:#16191c;--ct-card:#1e2226;--ct-fg:#d5d9dd;--ct-head:#eef1f3;--ct-muted:#8b939b;
+  --ct-accent:#9aa7b3;--ct-accent-2:#c0c8d0;
+}
+[data-theme="dark"][data-corp-theme="ocean-depths"]{
+  --ct-bg:#10171f;--ct-card:#18222d;--ct-fg:#dce6ea;--ct-head:#eef5f6;--ct-muted:#8698a3;
+  --ct-accent:#45a8a8;--ct-accent-2:#7fc9c9;
+}
+[data-theme="dark"][data-corp-theme="sunset-boulevard"]{
+  --ct-bg:#1a1618;--ct-card:#241f22;--ct-fg:#e8e0dd;--ct-head:#f0eae6;--ct-muted:#9a9094;
+  --ct-accent:#e88a6f;--ct-accent-2:#e9c46a;
+}
+[data-theme="dark"][data-corp-theme="tech-innovation"]{
+  --ct-bg:#0e141c;--ct-card:#161e28;--ct-fg:#dce6f0;--ct-head:#eef4fb;--ct-muted:#8695a6;
+  --ct-accent:#3d8bff;--ct-accent-2:#22d3ee;
+}
+
+/* ---------- 把主题变量映射到站点与首页 ----------
+   注意：Butterfly 的 index.css 里有 `[data-theme='dark']{--global-bg:#0d0d0d}`，
+   特异性与 :root 相同但先加载 → 会被它压过。
+   所以这里统一用 html[data-corp-theme] （0,1,1）提高特异性，确保主题色生效。 */
+html[data-corp-theme]{
+  --corp-accent:var(--ct-accent,#2563eb);
+  --corp-accent-weak:color-mix(in srgb,var(--ct-accent) 10%,transparent);
+  --corp-border:color-mix(in srgb,var(--ct-fg,#0f172a) 9%,transparent);
+  --corp-muted:var(--ct-muted,#64748b);
+  --hero-halo:color-mix(in srgb,var(--ct-accent) 12%,transparent);
+  --hero-flute:color-mix(in srgb,var(--ct-fg,#0f172a) 6%,transparent);
+  /* 接管 Butterfly 站点变量 */
+  --global-bg:var(--ct-bg,#f7f9fe);
+  --font-color:var(--ct-fg,#4c4948);
+  --card-bg:var(--ct-card,#fff);
+  --text-highlight-color:var(--ct-head,#1f2d3d);
+  --card-meta:var(--ct-muted,#858585);
+  --blockquote-color:var(--ct-muted,#6a737d);
+  --search-bg:color-mix(in srgb,var(--ct-fg,#0f172a) 5%,var(--ct-card,#fff));
+  --search-input-color:var(--ct-fg,#4c4948);
+  --search-a-color:var(--ct-fg,#4c4948);
+  --tab-border-color:color-mix(in srgb,var(--ct-fg,#0f172a) 8%,transparent);
+  --tab-button-color:var(--ct-head,#1f2d3d);
+  --hr-border:color-mix(in srgb,var(--ct-accent) 30%,transparent);
+  --hr-before-color:var(--ct-accent);
+  --scrollbar-color:var(--ct-accent);
+  --default-bg-color:var(--ct-accent);
+  --btn-hover-color:var(--ct-accent);
+}
+html[data-theme="dark"][data-corp-theme]{
+  --corp-border:color-mix(in srgb,#fff 12%,transparent);
+  --hero-flute:color-mix(in srgb,#fff 5%,transparent);
+}
+
+/* #web_bg 有 inline style 优先级最高，必须 !important 才能被主题接管 */
+#web_bg{background-color:var(--ct-bg,#f7f9fe)!important}
+
+/* 站内主要元素跟随主题 */
+body{color:var(--ct-fg)}
+.site-title,.site-name,.menu-list-title,.nav-title,.nav-site-title,
+.corp-hero-title,.corp-section-title,.corp-detail-title,.corp-card h3,
+.post-title,.post-header,.archive-title,.archive-list-title,
+.article-sort-title,.page-title,.home-title,.tag-title,.category-title,
+.recent-post-title,.search-result,.announcement-content{color:var(--ct-head)}
+.corp-hero-sub,.corp-card p,.corp-detail-text,.corp-about-text,
+.post-meta,.card-meta,.time,.site-info,.footer-inner{color:var(--ct-fg)}
+
+/* 侧边栏 / 抽屉面板跟随主题（Butterfly 默认写死 #1f1f1f） */
+.menus_items,.menus_item,.tool,.search-result .search-result-post-item{
+  background-color:color-mix(in srgb,var(--ct-bg) 92%,var(--ct-head))!important;
+}
+.menus_item:hover,.tool:hover{background-color:color-mix(in srgb,var(--ct-accent) 12%,var(--ct-bg))!important}
+#local-search .search-dialog{background-color:var(--ct-card)!important}
+#local-search .search-dialog-title,#local-search .search-close-button{color:var(--ct-head)!important}
+#local-search .search-input-placeholder{color:var(--ct-muted)!important}
+#local-search .search-result .search-result-post-item{background-color:transparent!important}
+
+/* 顶栏遮罩跟随主题（避免固定深色割裂） */
+#page-header{background-color:color-mix(in srgb,var(--ct-bg) 88%,transparent)!important}
+#page-header .site-title,#page-header .nav-title{color:var(--white)!important}
+
+.corp-card,.corp-detail{background:var(--ct-card);border-color:var(--corp-border)}
+.corp-card-icon{background:color-mix(in srgb,var(--ct-accent) 12%,transparent);color:var(--ct-accent)}
+.corp-btn.primary{background:var(--ct-accent);color:#fff}
+[data-theme="dark"] .corp-btn.primary{color:#0b1220}
+.corp-btn.ghost{border-color:color-mix(in srgb,var(--ct-accent) 45%,transparent);color:var(--ct-head)}
+.corp-card-link,.corp-more,.corp-about-link{color:var(--ct-accent)}
+.corp-hero-badge{border-color:var(--ct-accent);color:var(--ct-accent)}
+.corp-news-item{border-bottom-color:var(--corp-border);color:var(--ct-fg)}
+.corp-news-title{color:var(--ct-head)}
+.corp-about{border-color:var(--corp-border)}
