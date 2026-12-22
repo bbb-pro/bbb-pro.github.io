@@ -1,0 +1,441 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="dark"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><script>(function(){var T=['arctic-frost','botanical-garden','desert-rose','forest-canopy','golden-hour','midnight-galaxy','modern-minimalist','ocean-depths','sunset-boulevard','tech-innovation'];var d=document.documentElement;var q=(location.search.match(/[?&]skin=([a-z-]+)/)||[])[1];var l=null;try{l=localStorage.getItem('corpTheme')}catch(e){}var t=q&&T.indexOf(q)>=0?q:(l&&T.indexOf(l)>=0?l:T[Math.floor(Math.random()*T.length)]);d.setAttribute('data-corp-theme',t);d.setAttribute('data-corp-theme-name',t)})();</script><title>在线标签编辑器 · 批量标签导出与打印教程 | 包装&amp;物流工具箱</title><meta name="author" content="星辰月光酿大树,312655375@qq.com"><meta name="copyright" content="星辰月光酿大树"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#0d0d0d"><meta name="description" content="在线标签编辑器（Label Editor）批量标签导出与打印完整教程：导入 Excel 自动绑定字段、按列套打、批量打印分页设置、导出 PDF 送印，对标 Bartender 的批量标签工作流。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="在线标签编辑器 · 批量标签导出与打印教程">
+<meta property="og:url" content="https://057300.xyz/2026/12/22/%E5%9C%A8%E7%BA%BF%E6%A0%87%E7%AD%BE%E7%BC%96%E8%BE%91%E5%99%A8-%E6%89%B9%E9%87%8F%E6%A0%87%E7%AD%BE%E5%AF%BC%E5%87%BA%E4%B8%8E%E6%89%93%E5%8D%B0%E6%95%99%E7%A8%8B/">
+<meta property="og:site_name" content="包装&amp;物流工具箱">
+<meta property="og:description" content="在线标签编辑器（Label Editor）批量标签导出与打印完整教程：导入 Excel 自动绑定字段、按列套打、批量打印分页设置、导出 PDF 送印，对标 Bartender 的批量标签工作流。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://057300.xyz/img/label-batch-export/cover.jpg">
+<meta property="article:published_time" content="2026-12-22T01:30:00.000Z">
+<meta property="article:modified_time" content="2026-12-22T01:38:55.478Z">
+<meta property="article:author" content="星辰月光酿大树">
+<meta property="article:tag" content="工具">
+<meta property="article:tag" content="标签编辑器">
+<meta property="article:tag" content="使用说明">
+<meta property="article:tag" content="批量打印">
+<meta property="article:tag" content="标签导出">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://057300.xyz/img/label-batch-export/cover.jpg"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "在线标签编辑器 · 批量标签导出与打印教程",
+  "url": "https://057300.xyz/2026/12/22/%E5%9C%A8%E7%BA%BF%E6%A0%87%E7%AD%BE%E7%BC%96%E8%BE%91%E5%99%A8-%E6%89%B9%E9%87%8F%E6%A0%87%E7%AD%BE%E5%AF%BC%E5%87%BA%E4%B8%8E%E6%89%93%E5%8D%B0%E6%95%99%E7%A8%8B/",
+  "image": "https://057300.xyz/img/label-batch-export/cover.jpg",
+  "datePublished": "2026-12-22T01:30:00.000Z",
+  "dateModified": "2026-12-22T01:38:55.478Z",
+  "inLanguage": "zh-CN",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "星辰月光酿大树",
+      "url": "https://057300.xyz"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "包装&物流工具箱",
+    "url": "https://057300.xyz/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://057300.xyz/img/1.jpg"
+    }
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "包装&物流工具箱",
+    "url": "https://057300.xyz/"
+  }
+}</script><link rel="shortcut icon" href="/img/favicon.png"><link rel="canonical" href="https://057300.xyz/2026/12/22/%E5%9C%A8%E7%BA%BF%E6%A0%87%E7%AD%BE%E7%BC%96%E8%BE%91%E5%99%A8-%E6%89%B9%E9%87%8F%E6%A0%87%E7%AD%BE%E5%AF%BC%E5%87%BA%E4%B8%8E%E6%89%93%E5%8D%B0%E6%95%99%E7%A8%8B/"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=5.5.5"><link rel="stylesheet" href="/lib/fontawesome/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        if (!ttl) return
+        const expiry = Date.now() + ttl * 86400000
+        localStorage.setItem(key, JSON.stringify({ value, expiry }))
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return undefined
+        const { value, expiry } = JSON.parse(itemStr)
+        if (Date.now() > expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return value
+      }
+    }
+
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        Object.entries(attr).forEach(([key, val]) => script.setAttribute(key, val))
+        script.onload = script.onreadystatechange = () => {
+          if (!script.readyState || /loaded|complete/.test(script.readyState)) resolve()
+        }
+        script.onerror = reject
+        document.head.appendChild(script)
+      }),
+      getCSS: (url, id) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onload = link.onreadystatechange = () => {
+          if (!link.readyState || /loaded|complete/.test(link.readyState)) resolve()
+        }
+        link.onerror = reject
+        document.head.appendChild(link)
+      }),
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!false && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const activateDarkMode = () => {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          const mediaQueryDark = window.matchMedia('(prefers-color-scheme: dark)')
+          const mediaQueryLight = window.matchMedia('(prefers-color-scheme: light)')
+
+          if (theme === undefined) {
+            if (mediaQueryLight.matches) activateLightMode()
+            else if (mediaQueryDark.matches) activateDarkMode()
+            else {
+              const hour = new Date().getHours()
+              const isNight = hour <= 6 || hour >= 18
+              isNight ? activateDarkMode() : activateLightMode()
+            }
+            mediaQueryDark.addEventListener('change', () => {
+              if (saveToLocal.get('theme') === undefined) {
+                e.matches ? activateDarkMode() : activateLightMode()
+              }
+            })
+          } else {
+            theme === 'light' ? activateLightMode() : activateDarkMode()
+          }
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.xml","preload":false,"top_n_per_article":1,"unescape":false,"pagination":{"enable":false,"hitsPerPage":8},"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":true},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.13.0/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: true,
+  },
+  autoDarkmode: true
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '在线标签编辑器 · 批量标签导出与打印教程',
+  isHighlightShrink: false,
+  isToc: true,
+  pageType: 'post'
+}</script><link rel="stylesheet" href="/css/corp-home.css?v=2"><link rel="stylesheet" href="/css/corp-themes.css?v=1"><style>#footer{background-color:transparent!important;color:var(--font-color)}#footer a{color:var(--font-color)}#footer a:hover{color:var(--theme-color)}#footer .footer-other{background:none!important}.avatar-img{animation:avatar_turn_around 4s linear infinite!important}</style><meta name="baidu-site-verification" content="codeva-miQcAZD1WS" /><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1124987147181210" crossorigin="anonymous"></script><script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script><script>LA.init({id:"3RqyAkBd97JuF84j",ck:"3RqyAkBd97JuF84j",autoTrack:true})</script><script>
+var _hmt = _hmt || [];
+(function() {
+var hm = document.createElement("script");
+hm.src = "https://hm.baidu.com/hm.js?87c8e0d5bc10316e4785ef9f6300beeb";
+var s = document.getElementsByTagName("script")[0];
+s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<style>.card-announcement .notice-hi{font-weight:700}.card-announcement .notice-tip{font-size:.8rem;opacity:.72;margin:.4rem 0 .6rem}.card-announcement .notice-tools{margin:0;padding:0;list-style:none}.card-announcement .notice-tools li{margin:0 0 .6rem;padding-left:.6rem;border-left:2px solid #4aa8e0;line-height:1.5}.card-announcement .notice-tools li:last-child{margin-bottom:0}.card-announcement .notice-tools a{font-weight:600;font-size:.9rem;color:#1a7fc1;text-decoration:none}.card-announcement .notice-tools a:hover{text-decoration:underline}.card-announcement .notice-tools em{display:block;font-style:normal;font-size:.76rem;opacity:.7;margin-top:.15rem}[data-theme="dark"] .card-announcement .notice-tools a{color:#6cc0f0}[data-theme="dark"] .card-announcement .notice-tools li{border-left-color:#3d7fa8}</style><meta name="generator" content="Hexo 7.3.0"><link rel="alternate" href="/atom.xml" title="包装&物流工具箱" type="application/atom+xml">
+<link rel="alternate" href="/rss.xml" title="包装&物流工具箱" type="application/rss+xml">
+</head><body><a class="skip-to-content" href="#content-inner" data-i18n="a11y.skip">跳到主要内容</a><div class="bg-animation" id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/1.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">7</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">23</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">3</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="https://057300.xyz/lite_MD_editor/"><i class="fa-fw fas fa-edit"></i><span> MD编辑器</span></a></div><div class="menus_item"><a class="site-page" href="https://057300.xyz/diecut/" data-href-en="https://057300.xyz/diecut/en/box/"><i class="fa-fw fas fa-box"></i><span> 刀模设计</span></a></div><div class="menus_item"><a class="site-page" href="https://057300.xyz/loader-master/"><i class="fa-fw fas fa-truck-loading"></i><span> 装柜大师</span></a></div><div class="menus_item"><a class="site-page" href="https://057300.xyz/label-editor/"><i class="fa-fw fas fa-tags"></i><span> 在线标签</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-circle-info"></i><span> 关于</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg fixed" id="page-header" style="background-image: url(/img/label-batch-export/cover.jpg);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name" data-i18n="site.name">包装&amp;物流工具箱</span></a><a class="nav-page-title" href="/"><span class="site-name">在线标签编辑器 · 批量标签导出与打印教程</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span data-i18n="post.back_home">  返回首页</span></span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span data-i18n="search"> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="https://057300.xyz/lite_MD_editor/"><i class="fa-fw fas fa-edit"></i><span> MD编辑器</span></a></div><div class="menus_item"><a class="site-page" href="https://057300.xyz/diecut/" data-href-en="https://057300.xyz/diecut/en/box/"><i class="fa-fw fas fa-box"></i><span> 刀模设计</span></a></div><div class="menus_item"><a class="site-page" href="https://057300.xyz/loader-master/"><i class="fa-fw fas fa-truck-loading"></i><span> 装柜大师</span></a></div><div class="menus_item"><a class="site-page" href="https://057300.xyz/label-editor/"><i class="fa-fw fas fa-tags"></i><span> 在线标签</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-circle-info"></i><span> 关于</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">在线标签编辑器 · 批量标签导出与打印教程</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-22T01:30:00.000Z" title="发表于 2026-12-22 09:30:00">2026-12-22</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-22T01:38:55.478Z" title="更新于 2026-12-22 09:38:55">2026-12-22</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E5%9C%A8%E7%BA%BF%E5%B7%A5%E5%85%B7/">在线工具</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><div id="post-outdate-notice" data="{&quot;limitDay&quot;:365,&quot;messagePrev&quot;:&quot;It has been&quot;,&quot;messageNext&quot;:&quot;days since the last update, the content of the article may be outdated.&quot;,&quot;postUpdate&quot;:&quot;2026-12-22 09:38:55&quot;}" hidden></div><section style="background:#ffffff;border-radius:12px;font-family:'PingFang SC','Microsoft YaHei','Helvetica Neue',Arial,sans-serif;line-height:1.9;color:#1e293b;padding:12px 16px;max-width:100%;">
+
+<p style="margin:0 0 16px 0;font-size:15px;color:#334155;line-height:1.9;">如果你用过 <strong>Bartender</strong>，就知道「批量标签」是这类软件最值钱的功能：做一张模板，导入 Excel 数据表，一键套打出成百上千张不干胶。本篇教程完整演示 <a href="https://057300.xyz/label-editor/" style="color:#0d9488;text-decoration:none;" target="_blank">在线标签编辑器</a> 如何做到同样的事 —— 而且<strong>完全免费、数据不出本机</strong>。</p>
+
+<div style="background:#f0fdfa;border-left:4px solid #14b8a6;padding:12px 16px;margin:14px 0;border-radius:0 8px 8px 0;font-size:14px;color:#115e59;line-height:1.8;">
+🎬 <strong>配套视频教程</strong>：<a href="https://www.bilibili.com/video/BV1ef1tziEzF/" style="color:#0d9488;text-decoration:none;word-break:break-all;" target="_blank">《在线标签制作工具-批量标签导出功能教程（bartender 类似的功能）》</a>（B 站 · 2 分 15 秒）
+</div>
+
+<p style="text-align:center;margin:16px 0 4px 0;"><img src="/img/label-batch-export/cover.jpg" alt="标签编辑器批量套打界面" style="max-width:100%;border-radius:8px;display:inline-block;box-shadow:0 1px 6px rgba(0,0,0,.08);"></p>
+<p style="text-align:center;color:#94a3b8;font-size:13px;margin:0 0 18px 0;line-height:1.6;">标签模板 + Excel 数据表：改字段即改内容，一次套打整张表</p>
+
+<hr style="border:none;border-top:1px solid #e2e8f0;margin:24px 0;">
+
+<h2 style="font-size:18px;font-weight:bold;color:#0f766e;margin:30px 0 14px;padding-left:12px;border-left:4px solid #0f766e;line-height:1.5;">📋 整体流程（5 步）</h2>
+
+<div style="overflow-x:auto;margin:14px 0;"><table style="border-collapse:collapse;width:100%;font-size:14px;line-height:1.6;"><thead><tr><th style="border:1px solid #e2e8f0;padding:9px 12px;background:#f0fdfa;color:#0f766e;font-weight:bold;text-align:left;white-space:nowrap;">步骤</th><th style="border:1px solid #e2e8f0;padding:9px 12px;background:#f0fdfa;color:#0f766e;font-weight:bold;text-align:left;white-space:nowrap;">操作</th><th style="border:1px solid #e2e8f0;padding:9px 12px;background:#f0fdfa;color:#0f766e;font-weight:bold;text-align:left;white-space:nowrap;">要点</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;white-space:nowrap;"><strong>① 导入数据</strong></td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">上传 Excel / CSV</td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">底部数据栏点「上传 Excel/CSV」，<strong>表格第一行作为表头</strong></td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;white-space:nowrap;"><strong>② 建标签模板</strong></td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">画布上摆好标签内容</td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">文本框的<strong>属性名称</strong>与表头同名即自动绑定整列</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;white-space:nowrap;"><strong>③ 填字段</strong></td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">右侧属性面板填表头名</td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">如「品名」「Etain code」「Part No.」，<strong>打印时自动替换该列数据</strong></td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;white-space:nowrap;"><strong>④ 批量打印</strong></td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">顶部「批量打印」</td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">设置<strong>打印份数</strong>，超出自动分页</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;white-space:nowrap;"><strong>⑤ 输出</strong></td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">打印 / 导出 PDF</td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">可打印为 PDF 送印，也可走本地打印机</td></tr>
+</tbody></table></div>
+
+<hr style="border:none;border-top:1px solid #e2e8f0;margin:24px 0;">
+
+<h2 style="font-size:18px;font-weight:bold;color:#0f766e;margin:30px 0 14px;padding-left:12px;border-left:4px solid #0f766e;line-height:1.5;">🔧 第一步：导入 Excel 数据</h2>
+
+<p style="margin:0 0 16px 0;font-size:15px;color:#334155;line-height:1.9;">点底部数据栏的 <strong>「上传 Excel/CSV」</strong>，选择你的数据表。导入后顶部会出现提示条：</p>
+
+<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:12px 16px;margin:14px 0;font-size:14px;color:#334155;line-height:1.8;">
+✅ <strong>已识别 103 行数据</strong>
+</div>
+
+<p style="margin:0 0 16px 0;font-size:15px;color:#334155;line-height:1.9;">规则很简单：<strong>表格第一行作为表头</strong>。这一行的每个单元格就是一个「字段名」，之后你在标签上填写的属性名只要和它一模一样，就自动绑定整列数据。</p>
+
+<div style="background:#fffbeb;border-left:4px solid #f59e0b;padding:12px 16px;margin:14px 0;border-radius:0 8px 8px 0;font-size:14px;color:#78350f;line-height:1.8;">
+⚠️ <strong>常见坑</strong>：表头里的空格和全半角要跟标签里填的完全一致。「成品标签」和「成品标签 」是两个不同的字段，绑定不上时会直接显示占位文字。
+</div>
+
+<hr style="border:none;border-top:1px solid #e2e8f0;margin:24px 0;">
+
+<h2 style="font-size:18px;font-weight:bold;color:#0f766e;margin:30px 0 14px;padding-left:12px;border-left:4px solid #0f766e;line-height:1.5;">🖼️ 第二步：做一张标签模板</h2>
+
+<p style="margin:0 0 16px 0;font-size:15px;color:#334155;line-height:1.9;">在画布上摆好你的标签内容。典型的不干胶成品标签长这样：</p>
+
+<p style="text-align:center;margin:16px 0 4px 0;"><img src="/img/label-batch-export/step-data.jpg" alt="标签模板与数据表" style="max-width:100%;border-radius:8px;display:inline-block;box-shadow:0 1px 6px rgba(0,0,0,.08);"></p>
+<p style="text-align:center;color:#94a3b8;font-size:13px;margin:0 0 18px 0;line-height:1.6;">画布尺寸按实际标签设置（示例为 100 × 80 mm），右侧面板同步显示</p>
+
+<p style="margin:0 0 16px 0;font-size:15px;color:#334155;line-height:1.9;">画布上能看到 <strong>Part No.</strong>、<strong>Etain No.</strong>、<strong>成品标签</strong>、<strong>品名</strong>、<strong>Qty</strong>、<strong>N.W.</strong>、<strong>Part DESC.</strong> 等字段位，还有条码与公司 logo。<strong>这些文字现在都是占位的「文本」，下一步才替换成真实数据。</strong></p>
+
+<hr style="border:none;border-top:1px solid #e2e8f0;margin:24px 0;">
+
+<h2 style="font-size:18px;font-weight:bold;color:#0f766e;margin:30px 0 14px;padding-left:12px;border-left:4px solid #0f766e;line-height:1.5;">🔗 第三步：绑定字段（核心）</h2>
+
+<p style="margin:0 0 16px 0;font-size:15px;color:#334155;line-height:1.9;">选中画布上的文本框，右侧属性面板的<strong>「文本」</strong>标签下有一个内容输入框。把这里填成<strong>和 Excel 表头一模一样的名字</strong>即可：</p>
+
+<p style="text-align:center;margin:16px 0 4px 0;"><img src="/img/label-batch-export/step-bind.jpg" alt="文本属性面板绑定字段" style="max-width:100%;border-radius:8px;display:inline-block;box-shadow:0 1px 6px rgba(0,0,0,.08);"></p>
+<p style="text-align:center;color:#94a3b8;font-size:13px;margin:0 0 18px 0;line-height:1.6;">右侧「文本」面板：内容填表头名，如 Part No. / Etain code / 品名</p>
+
+<div style="overflow-x:auto;margin:14px 0;"><table style="border-collapse:collapse;width:100%;font-size:14px;line-height:1.6;"><thead><tr><th style="border:1px solid #e2e8f0;padding:9px 12px;background:#f0fdfa;color:#0f766e;font-weight:bold;text-align:left;white-space:nowrap;">Excel 表头</th><th style="border:1px solid #e2e8f0;padding:9px 12px;background:#f0fdfa;color:#0f766e;font-weight:bold;text-align:left;white-space:nowrap;">标签上要填</th><th style="border:1px solid #e2e8f0;padding:9px 12px;background:#f0fdfa;color:#0f766e;font-weight:bold;text-align:left;white-space:nowrap;">打印效果</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;"><code style="background:#f1f5f9;color:#0f172a;padding:1px 5px;border-radius:4px;font-size:0.92em;">Part No.</code></td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">Part No.</td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">该列的完整料号</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;"><code style="background:#f1f5f9;color:#0f172a;padding:1px 5px;border-radius:4px;font-size:0.92em;">Etain code</code></td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">Etain code</td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">客户单号</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;"><code style="background:#f1f5f9;color:#0f172a;padding:1px 5px;border-radius:4px;font-size:0.92em;">品名</code></td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">品名</td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">中文品名，可直接输入</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;"><code style="background:#f1f5f9;color:#0f172a;padding:1px 5px;border-radius:4px;font-size:0.92em;">Qty</code></td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">Qty</td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">数量</td></tr>
+</tbody></table></div>
+
+<div style="background:#eff6ff;border-left:4px solid #3b82f6;padding:12px 16px;margin:14px 0;border-radius:0 8px 8px 0;font-size:14px;color:#1e3a8a;line-height:1.8;">
+💡 <strong>条码同理</strong>：条码对象的属性面板里也有「Barcodes / Barcode code」之类的字段入口，填上表头名（如 <code style="background:#dbeafe;color:#1e3a8a;padding:1px 5px;border-radius:4px;font-size:0.92em;">Order code</code>），条码就会跟着每行数据变。
+</div>
+
+<p style="margin:0 0 16px 0;font-size:15px;color:#334155;line-height:1.9;"><strong>第四步：检查属性名称都没问题就可以打印。</strong>改完字段名，标签上的文字会立刻变成第一行数据的真实值 —— 这时扫一遍全页，确认没有哪个框还显示着「文本」这种占位字，就说明绑定全对了。</p>
+
+<hr style="border:none;border-top:1px solid #e2e8f0;margin:24px 0;">
+
+<h2 style="font-size:18px;font-weight:bold;color:#0f766e;margin:30px 0 14px;padding-left:12px;border-left:4px solid #0f766e;line-height:1.5;">🖨️ 第五步：批量打印</h2>
+
+<p style="margin:0 0 16px 0;font-size:15px;color:#334155;line-height:1.9;">点顶部工具栏的 <strong>「批量打印」</strong>，弹出对话框：</p>
+
+<p style="text-align:center;margin:16px 0 4px 0;"><img src="/img/label-batch-export/step-dialog.jpg" alt="批量打印对话框" style="max-width:100%;border-radius:8px;display:inline-block;box-shadow:0 1px 6px rgba(0,0,0,.08);"></p>
+<p style="text-align:center;color:#94a3b8;font-size:13px;margin:0 0 18px 0;line-height:1.6;">批量打印对话框：打印份数 + 超行自动分页提示</p>
+
+<div style="overflow-x:auto;margin:14px 0;"><table style="border-collapse:collapse;width:100%;font-size:14px;line-height:1.6;"><thead><tr><th style="border:1px solid #e2e8f0;padding:9px 12px;background:#f0fdfa;color:#0f766e;font-weight:bold;text-align:left;white-space:nowrap;">设置项</th><th style="border:1px solid #e2e8f0;padding:9px 12px;background:#f0fdfa;color:#0f766e;font-weight:bold;text-align:left;white-space:nowrap;">说明</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;white-space:nowrap;"><strong>打印份数</strong></td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">要打印的标签数量。<strong>直接填数据总行数</strong>（示例 103 行就填 103），一行数据出一张标签</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;white-space:nowrap;"><strong>自动分页</strong></td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">提示「超过打印份数（103 行）时自动分页」，超出部分自动排到下一页，不会丢</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;white-space:nowrap;"><strong>排版</strong></td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">按当前页尺寸（标签尺寸 + 间隙）把标签排在 A4 上，自动计算每页能放多少张</td></tr>
+</tbody></table></div>
+
+<div style="background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;margin:14px 0;border-radius:0 8px 8px 0;font-size:14px;color:#7f1d1d;line-height:1.8;">
+⚠️ <strong>份数填小了会漏打</strong>。视频里的原话是「直接改为 103 就可以全部打印」—— 数据有 103 行，份数就填 103。少填几张，那几张就悄悄没了。
+</div>
+
+<p style="margin:0 0 16px 0;font-size:15px;color:#334155;line-height:1.9;">确认后会调起浏览器打印窗口：</p>
+
+<p style="text-align:center;margin:16px 0 4px 0;"><img src="/img/label-batch-export/step-print.jpg" alt="打印预览窗口" style="max-width:100%;border-radius:8px;display:inline-block;box-shadow:0 1px 6px rgba(0,0,0,.08);"></p>
+<p style="text-align:center;color:#94a3b8;font-size:13px;margin:0 0 18px 0;line-height:1.6;">打印预览：目标打印机、页面「全部」、每页打印份数 1</p>
+
+<div style="overflow-x:auto;margin:14px 0;"><table style="border-collapse:collapse;width:100%;font-size:14px;line-height:1.6;"><thead><tr><th style="border:1px solid #e2e8f0;padding:9px 12px;background:#f0fdfa;color:#0f766e;font-weight:bold;text-align:left;white-space:nowrap;">打印窗口选项</th><th style="border:1px solid #e2e8f0;padding:9px 12px;background:#f0fdfa;color:#0f766e;font-weight:bold;text-align:left;white-space:nowrap;">该选什么</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;white-space:nowrap;">目标打印机</td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">要送印就选「另存为 PDF」；要直接贴标就选你的<strong>标签打印机</strong></td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;white-space:nowrap;">页面</td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">选<strong>「全部」</strong>，别只打第一页</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;white-space:nowrap;">每页打印份数</td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">保持 <strong>1</strong>。标签已经在页面里排好了，再乘份数会重复</td></tr>
+</tbody></table></div>
+
+<hr style="border:none;border-top:1px solid #e2e8f0;margin:24px 0;">
+
+<h2 style="font-size:18px;font-weight:bold;color:#0f766e;margin:30px 0 14px;padding-left:12px;border-left:4px solid #0f766e;line-height:1.5;">📤 批量导出 PDF</h2>
+
+<p style="margin:0 0 16px 0;font-size:15px;color:#334155;line-height:1.9;">除了「批量打印」，顶部工具栏还有独立的 <strong>「导出 PDF」</strong> 按钮，输出的是<strong>矢量 PDF</strong>（条码是矢量矩形而非位图，放大不糊、扫码器识别更稳），同样可以走「另存为 PDF」交给印厂。</p>
+
+<p style="margin:0 0 16px 0;font-size:15px;color:#334155;line-height:1.9;">如果你的打印机是<strong>标签机</strong>（Zebra / Brother / 汉印等），推荐用「导出 PDF → 打印到标签机驱动」这条路，而不是直接浏览器打印 —— 标签机的驱动对页边距和偏移有自己的处理，PDF 更可控。</p>
+
+<hr style="border:none;border-top:1px solid #e2e8f0;margin:24px 0;">
+
+<h2 style="font-size:18px;font-weight:bold;color:#0f766e;margin:30px 0 14px;padding-left:12px;border-left:4px solid #0f766e;line-height:1.5;">💡 实操建议</h2>
+
+<ul style="margin:12px 0 16px 0;padding-left:22px;">
+<li style="margin:0 0 8px 0;color:#334155;line-height:1.7;"><strong>先打一张试</strong>：份数先填 1，确认尺寸、条码清晰度、字段位置都对，再放大份数</li>
+<li style="margin:0 0 8px 0;color:#334155;line-height:1.7;"><strong>表头先对齐</strong>：把 Excel 表头改得跟标签字段名完全一致，能省掉大量调试</li>
+<li style="margin:0 0 8px 0;color:#334155;line-height:1.7;"><strong>模板存下来复用</strong>：「模板」功能可把当前画布存到本地（localStorage），下次直接打开改几个字段名就能用</li>
+<li style="margin:0 0 8px 0;color:#334155;line-height:1.7;"><strong>条码单独验</strong>：批量打印前用手机扫一张，确认条码能识别再送印</li>
+<li style="margin:0 0 8px 0;color:#334155;line-height:1.7;"><strong>数据不出本机</strong>：Excel 只在浏览器里解析，不上传服务器，敏感料号可放心用</li>
+</ul>
+
+<hr style="border:none;border-top:1px solid #e2e8f0;margin:24px 0;">
+
+<h2 style="font-size:18px;font-weight:bold;color:#0f766e;margin:30px 0 14px;padding-left:12px;border-left:4px solid #0f766e;line-height:1.5;">📄 相关链接</h2>
+
+<div style="overflow-x:auto;margin:14px 0;"><table style="border-collapse:collapse;width:100%;font-size:14px;line-height:1.6;"><thead><tr><th style="border:1px solid #e2e8f0;padding:9px 12px;background:#f0fdfa;color:#0f766e;font-weight:bold;text-align:left;white-space:nowrap;">资源</th><th style="border:1px solid #e2e8f0;padding:9px 12px;background:#f0fdfa;color:#0f766e;font-weight:bold;text-align:left;white-space:nowrap;">链接</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;white-space:nowrap;">在线标签编辑器</td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;"><a href="https://057300.xyz/label-editor/" style="color:#0d9488;text-decoration:none;word-break:break-all;" target="_blank">https://057300.xyz/label-editor/</a></td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;white-space:nowrap;">视频教程</td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;"><a href="https://www.bilibili.com/video/BV1ef1tziEzF/" style="color:#0d9488;text-decoration:none;word-break:break-all;" target="_blank">https://www.bilibili.com/video/BV1ef1tziEzF/</a></td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;white-space:nowrap;">完整使用说明</td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;"><a href="https://057300.xyz/2026/09/12/%E5%9C%A8%E7%BA%BF%E6%A0%87%E7%AD%BE%E7%BC%96%E8%BE%91%E5%99%A8-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E/" style="color:#0d9488;text-decoration:none;" target="_blank">在线标签编辑器 · 使用说明</a></td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;white-space:nowrap;">开源仓库</td><td style="border:1px solid #e2e8f0;padding:9px 12px;color:#334155;vertical-align:top;">GitHub · MIT License</td></tr>
+</tbody></table></div>
+
+<p style="margin:24px 0 16px 0;font-size:15px;color:#334155;line-height:1.9;"><strong>Label Editor</strong> 是一款纯前端的单文件标签 / 不干胶 / 条码标签编辑器：拖拽排版文本、形状、图片与矢量条码，导入 Excel 批量套打，导出矢量 PDF。无需注册、无需上传，全部在本机浏览器内完成。</p>
+
+</section>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="https://057300.xyz">星辰月光酿大树</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://057300.xyz/2026/12/22/%E5%9C%A8%E7%BA%BF%E6%A0%87%E7%AD%BE%E7%BC%96%E8%BE%91%E5%99%A8-%E6%89%B9%E9%87%8F%E6%A0%87%E7%AD%BE%E5%AF%BC%E5%87%BA%E4%B8%8E%E6%89%93%E5%8D%B0%E6%95%99%E7%A8%8B/">https://057300.xyz/2026/12/22/%E5%9C%A8%E7%BA%BF%E6%A0%87%E7%AD%BE%E7%BC%96%E8%BE%91%E5%99%A8-%E6%89%B9%E9%87%8F%E6%A0%87%E7%AD%BE%E5%AF%BC%E5%87%BA%E4%B8%8E%E6%89%93%E5%8D%B0%E6%95%99%E7%A8%8B/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="https://057300.xyz" target="_blank">包装&物流工具箱</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/%E5%B7%A5%E5%85%B7/">工具</a><a class="post-meta__tags" href="/tags/%E6%A0%87%E7%AD%BE%E7%BC%96%E8%BE%91%E5%99%A8/">标签编辑器</a><a class="post-meta__tags" href="/tags/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E/">使用说明</a><a class="post-meta__tags" href="/tags/%E6%89%B9%E9%87%8F%E6%89%93%E5%8D%B0/">批量打印</a><a class="post-meta__tags" href="/tags/%E6%A0%87%E7%AD%BE%E5%AF%BC%E5%87%BA/">标签导出</a></div><div class="post-share"><div class="social-share" data-image="/img/label-batch-export/cover.jpg" data-sites="facebook,x,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related full-width" href="/2026/11/23/%E7%AC%AC%E4%B8%80%E7%AC%94%E6%89%93%E8%B5%8F/" title="第一笔打赏"><img class="cover" src="/img/first-tip/tip-screenshot.png" onerror="onerror=null;src='/img/404.jpg'" alt="cover of next post"><div class="info text-right"><div class="info-1"><div class="info-item-1">下一篇</div><div class="info-item-2">第一笔打赏</div></div><div class="info-2"><div class="info-item-1"> 今天收到网站的第一笔打赏，10 元，来自一位叫「*貅」的朋友，有点小感动。 这 10 块不是重点，重点是——有人在用我做的这个东西。 谢谢你，*貅。也谢谢每一个路过的人。 会继续做下去的。    </div></div></div></a></nav><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><a class="pagination-related" href="/2026/09/12/%E5%9C%A8%E7%BA%BF%E6%A0%87%E7%AD%BE%E7%BC%96%E8%BE%91%E5%99%A8-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E/" title="在线标签编辑器 · 使用说明"><img class="cover" src="/img/label-editor-usage/ui-overview.png" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-09-12</div><div class="info-item-2">在线标签编辑器 · 使用说明</div></div><div class="info-2"><div class="info-item-1"> 一个单文件标签 / 不干胶 / 条码标签可视化编辑器：在浏览器里拖拽排版文本、形状、图片与矢量条码，所见即所得地设计标签，并导出为 PDF（矢量）/ PNG 或批量打印。 🔗 在线演示：https://057300.xyz/label-editor/  三栏式编辑器：左侧工具箱 · 中间无限画布 · 右侧属性面板 · 底部数据栏  ✨ 功能特性 类别能力画布无限画布、CSS 视口缩放、滚轮以光标为中心缩放、中键拖动平移、双击中键「适应画布」对象文本、矩形、椭圆、直线、图片、条码、二维码条码Code128 / Code39 / EAN(EAN-13) / UPC / DataMatrix / QR，矢量矩形组渲染（扫码可用），二维码支持容错等级 L / M / Q / H素材内置 2100+ 个矢量线稿图标（Lucide / 自绘包装储运标志 / Twemoji），按分类与关键词检索，插入后可改色与描边粗细数据上传 Excel / CSV，文本框名称与表头同名即自动绑定整列，按行预览、批量套打与批量导出多选编排6 种对齐（左/水平居中/右/上/垂直居中/下）、编组 / 解组图层...</div></div></div></a><a class="pagination-related" href="/2026/08/27/%E8%A3%85%E6%9F%9C%E5%A4%A7%E5%B8%88-Loader-Master-%E9%9B%86%E8%A3%85%E7%AE%B1%E8%A3%85%E6%9F%9C%E8%AE%A1%E7%AE%97%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D/" title="装柜大师 Loader Master —— 浏览器里的集装箱装柜计算工具"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-08-27</div><div class="info-item-2">装柜大师 Loader Master —— 浏览器里的集装箱装柜计算工具</div></div><div class="info-2"><div class="info-item-1"> 发货前心里没底：这柜子到底能装多少？怎么码最省空间？重心稳不稳？装柜大师（Loader Master） 是一个单文件、零依赖的浏览器端集装箱装柜计算工具，帮你一键算出「怎么码、能装多少、重心稳不稳」，还能导出 PDF 作业单。  ✨ 这是什么装柜大师是一个纯前端的集装箱装载规划工具：无需后端、无需安装，双击 HTML 即可在任意现代浏览器运行。它适用于外贸、仓储、物流、拼柜等场景，帮你在发货前快速得到一份可落地的装柜方案。  🌐 在线使用：https://057300.xyz/loader-master/   🚀 三步上手 选柜型：顶部下拉框选目标集装箱（默认 40HQ），内置 20GP &#x2F; 40GP &#x2F; 40HQ &#x2F; 45HQ 四种标准内尺寸与限重。 加货物：点「＋ 添加货物」填尺寸、重量、数量，勾选托盘可看实时打托预览。 算方案：点「🚀 计算装柜」，立刻得到 3D 装柜图、汇总表、货物明细与告警提示，再一键导出 PDF &#x2F; Excel。  📖 操作演示① 选择柜型在顶部「柜型」下拉框选择目标集装箱，默认 40HQ。内置标准集装...</div></div></div></a><a class="pagination-related" href="/2026/09/08/%E5%9C%A8%E7%BA%BF%E6%A0%87%E7%AD%BE%E7%BC%96%E8%BE%91%E5%99%A8-Label-Editor-%E4%BB%8B%E7%BB%8D/" title="在线标签编辑器 Label Editor —— 浏览器里的矢量条码标签设计工具"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-09-08</div><div class="info-item-2">在线标签编辑器 Label Editor —— 浏览器里的矢量条码标签设计工具</div></div><div class="info-2"><div class="info-item-1">一个单文件标签 &#x2F; 不干胶 &#x2F; 条码标签可视化编辑器：在浏览器里拖拽排版文本、形状、图片与矢量条码，所见即所得地设计标签，并导出为 PDF（矢量）&#x2F; PNG 或批量打印。  🔗 在线演示：https://057300.xyz/label-editor/   ✨ 功能特性   类别 能力    画布 无限画布、CSS 视口缩放、滚轮以光标为中心缩放、中键拖动平移、双击中键「适应画布」   对象 文本、矩形、椭圆、直线、图片、条码、二维码   条码 Code128 &#x2F; Code39 &#x2F; EAN(EAN-13) &#x2F; UPC &#x2F; DataMatrix &#x2F; QR，矢量矩形组渲染（扫码可用），二维码支持容错等级 L &#x2F; M &#x2F; Q &#x2F; H   多选编排 6 种对齐（左&#x2F;水平居中&#x2F;右&#x2F;上&#x2F;垂直居中&#x2F;下）、编组 &#x2F; 解组   图层 置于顶层 &#x2F; 置于底层 &#x2F; 上移一层 &#x2F; 下移一层   模板 保存...</div></div></div></a><a class="pagination-related" href="/2026/07/22/Lite-MD-Editor-v1.0.0-%E5%8F%91%E5%B8%83%E5%85%AC%E5%91%8A/" title="🎉 Lite MD Editor v1.0.0 正式发布"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-07-22</div><div class="info-item-2">🎉 Lite MD Editor v1.0.0 正式发布</div></div><div class="info-2"><div class="info-item-1">Lite MD Editor v1.0.0🎉 首个正式版本轻量化的 Markdown 编辑器，像 Word 一样编辑和阅读 .md 文件，纯本地运行，无需登录和联网。 ✨ 功能特性 📝 Markdown 编辑：完整语法支持，代码块高亮 👁️ 实时预览：支持 GitHub Flavored Markdown（表格、任务列表、删除线等） 🔀 三种模式：编辑 &#x2F; 分屏（默认）&#x2F; 预览，一键切换 🗂️ 文件操作：新建、打开、保存、另存为 📄 PDF 导出：一键导出为 PDF（Ctrl+E） 🎨 Word 风格工具栏：标题、加粗、斜体、列表、链接、代码块、表格等快捷按钮 ⌨️ 键盘快捷键：Ctrl+S&#x2F;N&#x2F;O&#x2F;Shift+S&#x2F;B&#x2F;I&#x2F;E 📊 状态栏：文件名、保存状态、字数统计（中英文混合） 🚫 纯本地：无后端、无登录、无网络请求  📦 下载   文件 说明 适用    Lite-MD-Editor-Setup-1.0.0.exe NSIS 安装包（约 78MB） 推荐普通用户，双击安装   ...</div></div></div></a><a class="pagination-related" href="/2026/07/24/DieCut-Designer-%E5%88%80%E6%A8%A1%E8%AE%BE%E8%AE%A1%E5%99%A8%E4%BB%8B%E7%BB%8D/" title="免费的在线刀版工具发布简介"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-07-24</div><div class="info-item-2">免费的在线刀版工具发布简介</div></div><div class="info-2"><div class="info-item-1">项目简介DieCut Designer 是一个纯前端（无框架）的刀模设计工具，内置 1278 种标准纸盒盒型。用户可以通过改变长 &#x2F; 宽 &#x2F; 高等参数，实时生成对应的刀线（裁切）与压线（折痕）展开图，并一键导出为 SVG &#x2F; DXF &#x2F; PDF 三种格式，直接对接打样、模切与 CAD 流程。 核心数据流：参数变化 → 防抖 → 调用 Packmage API 计算几何 → 前端渲染 SVG 刀模图 → 导出。 线上地址：http://057300.xyz/diecut/  功能特性 完整盒型库（1278 种）：覆盖 FEFCO &#x2F; 卡纸盒 &#x2F; 礼盒 &#x2F; 异形盒等，支持关键词与盒型 ID 搜索，按分类浏览。 参数化实时调整：修改长（L）、宽（W）、高（D）等参数后，刀模图在 1~2 秒内自动重算并刷新，自动适配视图。 专业刀模渲染： 刀线（裁切）红色实线，压线（折痕）蓝色虚线，符合印前规范。 坐标单位为毫米（mm），可直接用于生产。 支持尺寸标注（Dimensions）、网格（Grid）、部件标签（Labels）...</div></div></div></a></div></div><hr class="custom-hr"/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div></div><div class="comment-wrap"><div><div id="giscus-wrap"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/1.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">星辰月光酿大树</div><div class="author-info-description">一个打工仔</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">7</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">23</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">3</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/bbb-pro/bbb-pro.github.io"><i class="fab fa-github"></i><span>GitHub</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/bbb-pro/bbb-pro.github.io" target="_blank" title="GitHub"><i class="fab fa-github" style="color: #24292e;"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content"><div class="notice-hi">欢迎来到星辰月光酿大树！</div>
+<p class="notice-tip">这几个在线小工具都是我自己写的，免安装、点开即用 👇</p>
+<ul class="notice-tools">
+  <li>
+    <a href="https://057300.xyz/label-editor/" target="_blank" rel="noopener">Label Editor 标签编辑器</a>
+    <em>条码 / 不干胶标签可视化设计，支持二维码、批量套打，导出 PDF/PNG</em>
+  </li>
+  <li>
+    <a href="https://057300.xyz/loader-master/" target="_blank" rel="noopener">LoaderMaster 装柜大师</a>
+    <em>集装箱装柜仿真计算，输出 3D 码放方案，适合外贸物流测算装货量</em>
+  </li>
+  <li>
+    <a href="https://057300.xyz/diecut/" target="_blank" rel="noopener">DieCut Designer 刀版工具</a>
+    <em>上千种纸盒刀模展开图生成，输出 SVG/DXF/PDF，对接印刷打样</em>
+  </li>
+  <li>
+    <a href="https://057300.xyz/lite_MD_editor/" target="_blank" rel="noopener">Lite MD Editor</a>
+    <em>本地 Markdown 编辑器，类 Word 可视化编辑，支持 PDF 导出</em>
+  </li>
+</ul>
+</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link"><span class="toc-number">1.</span> <span class="toc-text">📋 整体流程（5 步）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link"><span class="toc-number">2.</span> <span class="toc-text">🔧 第一步：导入 Excel 数据</span></a></li><li class="toc-item toc-level-2"><a class="toc-link"><span class="toc-number">3.</span> <span class="toc-text">🖼️ 第二步：做一张标签模板</span></a></li><li class="toc-item toc-level-2"><a class="toc-link"><span class="toc-number">4.</span> <span class="toc-text">🔗 第三步：绑定字段（核心）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link"><span class="toc-number">5.</span> <span class="toc-text">🖨️ 第五步：批量打印</span></a></li><li class="toc-item toc-level-2"><a class="toc-link"><span class="toc-number">6.</span> <span class="toc-text">📤 批量导出 PDF</span></a></li><li class="toc-item toc-level-2"><a class="toc-link"><span class="toc-number">7.</span> <span class="toc-text">💡 实操建议</span></a></li><li class="toc-item toc-level-2"><a class="toc-link"><span class="toc-number">8.</span> <span class="toc-text">📄 相关链接</span></a></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/2026/12/22/%E5%9C%A8%E7%BA%BF%E6%A0%87%E7%AD%BE%E7%BC%96%E8%BE%91%E5%99%A8-%E6%89%B9%E9%87%8F%E6%A0%87%E7%AD%BE%E5%AF%BC%E5%87%BA%E4%B8%8E%E6%89%93%E5%8D%B0%E6%95%99%E7%A8%8B/" title="在线标签编辑器 · 批量标签导出与打印教程"><img src="/img/label-batch-export/cover.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="在线标签编辑器 · 批量标签导出与打印教程"/></a><div class="content"><a class="title" href="/2026/12/22/%E5%9C%A8%E7%BA%BF%E6%A0%87%E7%AD%BE%E7%BC%96%E8%BE%91%E5%99%A8-%E6%89%B9%E9%87%8F%E6%A0%87%E7%AD%BE%E5%AF%BC%E5%87%BA%E4%B8%8E%E6%89%93%E5%8D%B0%E6%95%99%E7%A8%8B/" title="在线标签编辑器 · 批量标签导出与打印教程">在线标签编辑器 · 批量标签导出与打印教程</a><time datetime="2026-12-22T01:30:00.000Z" title="发表于 2026-12-22 09:30:00">2026-12-22</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/11/23/%E7%AC%AC%E4%B8%80%E7%AC%94%E6%89%93%E8%B5%8F/" title="第一笔打赏"><img src="/img/first-tip/tip-screenshot.png" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="第一笔打赏"/></a><div class="content"><a class="title" href="/2026/11/23/%E7%AC%AC%E4%B8%80%E7%AC%94%E6%89%93%E8%B5%8F/" title="第一笔打赏">第一笔打赏</a><time datetime="2026-11-23T08:19:00.000Z" title="发表于 2026-11-23 16:19:00">2026-11-23</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/09/12/%E5%9C%A8%E7%BA%BF%E6%A0%87%E7%AD%BE%E7%BC%96%E8%BE%91%E5%99%A8-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E/" title="在线标签编辑器 · 使用说明"><img src="/img/label-editor-usage/ui-overview.png" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="在线标签编辑器 · 使用说明"/></a><div class="content"><a class="title" href="/2026/09/12/%E5%9C%A8%E7%BA%BF%E6%A0%87%E7%AD%BE%E7%BC%96%E8%BE%91%E5%99%A8-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E/" title="在线标签编辑器 · 使用说明">在线标签编辑器 · 使用说明</a><time datetime="2026-09-12T04:40:00.000Z" title="发表于 2026-09-12 12:40:00">2026-09-12</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/09/08/%E5%9C%A8%E7%BA%BF%E6%A0%87%E7%AD%BE%E7%BC%96%E8%BE%91%E5%99%A8-Label-Editor-%E4%BB%8B%E7%BB%8D/" title="在线标签编辑器 Label Editor —— 浏览器里的矢量条码标签设计工具">在线标签编辑器 Label Editor —— 浏览器里的矢量条码标签设计工具</a><time datetime="2026-09-07T16:00:00.000Z" title="发表于 2026-09-08 00:00:00">2026-09-08</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/08/27/%E8%A3%85%E6%9F%9C%E5%A4%A7%E5%B8%88-Loader-Master-%E9%9B%86%E8%A3%85%E7%AE%B1%E8%A3%85%E6%9F%9C%E8%AE%A1%E7%AE%97%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D/" title="装柜大师 Loader Master —— 浏览器里的集装箱装柜计算工具">装柜大师 Loader Master —— 浏览器里的集装箱装柜计算工具</a><time datetime="2026-08-27T07:30:00.000Z" title="发表于 2026-08-27 15:30:00">2026-08-27</time></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By 星辰月光酿大树</span><span class="framework-info"><span data-i18n="footer.framework">框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 7.3.0</a><span class="footer-separator">|</span><span data-i18n="footer.theme">主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.5.5</a></span><div class="footer_custom_text" data-i18n="footer.custom">热爱可抵岁月漫长</div><div class="corp-theme-bar"><button class="corp-theme-btn" type="button" id="corp-theme-shuffle" title="换一套主题" aria-label="换一套主题" data-i18n="theme.shuffle">换一套主题</button><span class="corp-theme-name" id="corp-theme-name" aria-live="polite"></span></div></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换" aria-label="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置" aria-label="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><a id="to_comment" href="#post-comment" title="前往评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部" aria-label="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.5.5"></script><script src="/js/main.js?v=5.5.5"></script><div class="js-pjax"><script>(() => {
+  const isShuoshuo = GLOBAL_CONFIG_SITE.pageType === 'shuoshuo'
+  const option = {"data-mapping":"pathname","data-reactions-enabled":1,"data-emit-metadata":0,"data-input-position":"bottom","data-lang":"zh-CN"}
+
+  const getGiscusTheme = theme => theme === 'dark' ? 'dark' : 'light'
+
+  const createScriptElement = config => {
+    const ele = document.createElement('script')
+    Object.entries(config).forEach(([key, value]) => {
+      ele.setAttribute(key, value)
+    })
+    return ele
+  }
+
+  const loadGiscus = (el = document, key) => {
+    const mappingConfig = isShuoshuo
+      ? { 'data-mapping': 'specific', 'data-term': key }
+      : { 'data-mapping': (option && option['data-mapping']) || 'pathname' }
+
+    const giscusConfig = {
+      src: 'https://giscus.app/client.js',
+      'data-repo': 'bbb-pro/bbb-pro.github.io',
+      'data-repo-id': 'R_kgDOTY8sDQ',
+      'data-category-id': 'DIC_kwDOTY8sDc4DJNu3',
+      'data-theme': getGiscusTheme(document.documentElement.getAttribute('data-theme')),
+      'data-reactions-enabled': '1',
+      crossorigin: 'anonymous',
+      async: true,
+      ...option,
+      ...mappingConfig
+    }
+
+    const scriptElement = createScriptElement(giscusConfig)
+
+    el.querySelector('#giscus-wrap').appendChild(scriptElement)
+
+    if (isShuoshuo) {
+      window.shuoshuoComment.destroyGiscus = () => {
+        if (el.children.length) {
+          el.innerHTML = ''
+          el.classList.add('no-comment')
+        }
+      }
+    }
+  }
+
+  const changeGiscusTheme = theme => {
+    const iframe = document.querySelector('#giscus-wrap iframe')
+    if (iframe) {
+      const message = {
+        giscus: {
+          setConfig: {
+            theme: getGiscusTheme(theme)
+          }
+        }
+      }
+      iframe.contentWindow.postMessage(message, 'https://giscus.app')
+    }
+  }
+
+  btf.addGlobalFn('themeChange', changeGiscusTheme, 'giscus')
+
+  if (isShuoshuo) {
+    'Giscus' === 'Giscus'
+      ? window.shuoshuoComment = { loadComment: loadGiscus }
+      : window.loadOtherComment = loadGiscus
+    return
+  }
+
+  if ('Giscus' === 'Giscus' || !false) {
+    if (false) btf.loadComment(document.getElementById('giscus-wrap'), loadGiscus)
+    else loadGiscus()
+  } else {
+    window.loadOtherComment = loadGiscus
+  }
+})()</script></div><script>(function(){function spin(){try{var avs=document.querySelectorAll('.avatar-img');avs.forEach(function(av){av.style.setProperty('animation-direction',Math.random()<0.5?'reverse':'normal','important');});}catch(e){}}if(document.readyState!=='loading'){spin();}else{document.addEventListener('DOMContentLoaded',spin);}document.addEventListener('pjax:complete',spin);window.addEventListener('load',spin);})();</script><script src="/js/corp-theme.js?v=20261203"></script><script>(function(){var b=document.getElementById('corp-theme-shuffle');var n=document.getElementById('corp-theme-name');if(!b)return;function label(){if(n&&window.corpTheme){n.textContent=window.corpTheme.nameOf(window.corpTheme.current());}}b.addEventListener('click',function(){if(window.corpTheme){window.corpTheme.shuffle();label();}});label();document.addEventListener('pjax:complete',function(){b=document.getElementById('corp-theme-shuffle');n=document.getElementById('corp-theme-name');if(b&&!b.__b){b.__b=1;b.addEventListener('click',function(){if(window.corpTheme){window.corpTheme.shuffle();label();}});}label();});})();</script><script src="/js/i18n.js?v=20261203"></script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button" type="button" title="关闭" aria-label="关闭"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="local-search-input"><input placeholder="搜索文章..." type="text" data-i18n-attr="placeholder:search.placeholder,aria-label:search.placeholder"/></div><hr/><div id="local-search-results"></div><div class="ais-Pagination" id="local-search-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="local-search-stats"></div></div><div id="search-mask"></div><script src="/js/search/local-search.js?v=5.5.5"></script></div></div></body></html>
