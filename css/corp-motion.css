@@ -3,104 +3,80 @@
    --------------------------------------------------------------------------
    参考站的动效规律（从其 CSS 提取）：
      · 入场曲线   cubic-bezier(.34,1.4,.64,1)  —— 回弹 overshoot
-     · 入场位移   translateY(4~12px) + scale(.93~.97)，不做大位移
+     · 入场位移   translateY(4~24px) + scale(.92~.95)
      · hover 缓动 transform .18s cubic-bezier(.4,0,.2,1)
      · hover 位移 translateY(-1px)（克制）；图标/小按钮 scale(1.08~1.12)
-     · 呼吸灯     2.2s ease-in-out infinite，opacity 1→.55 + scale 1→.78
+     · 呼吸灯     2.2s ease-in-out infinite，opacity 1→.5 + scale 1→.72
      · reduced-motion 逐个降级为 none
 
-   ⚠️ 触发方式：**滚动进入视口才播**（IntersectionObserver）。
-      首屏元素用 .corp-in-view 立即触发；下方区块滚到才播 ——
-      否则动画在视口外就已经播完，用户滚动过去看到的是静态终态。
+   ⚠️ 显隐机制：**纯 transition，不用 @keyframes 做入场**
+      因为 animation-fill-mode: forwards 会锁定 opacity 并压过 transition，
+      导致「移除 .corp-in-view 时瞬间消失（无淡出）」。
+      transition 的 after-change style 决定缓动与延迟：
+        · 进入时 .corp-in-view 提供弹簧曲线 + 错峰 delay
+        · 离开时回落到基础规则 → 延迟归零、平滑淡出
+      transition 同样支持 cubic-bezier 弹簧曲线，观感一致。
+
+   时长与位移通过 CSS 变量控制：
+     --corp-dur   时长     --corp-dist  位移     --corp-scale 缩放
    ========================================================================== */
 
-/* ---------- 入场动画基元 ---------- */
-@keyframes corpFadeUp{
-  from{opacity:0;transform:translateY(16px)}
-  to{opacity:1;transform:translateY(0)}
-}
-@keyframes corpFadeUpSm{
-  from{opacity:0;transform:translateY(10px)}
-  to{opacity:1;transform:translateY(0)}
-}
-@keyframes corpScaleIn{
-  from{opacity:0;transform:scale(.92)}
-  to{opacity:1;transform:scale(1)}
-}
-@keyframes corpScaleInSoft{
-  from{opacity:0;transform:scale(.95)}
-  to{opacity:1;transform:scale(1)}
-}
-@keyframes corpFadeIn{
-  from{opacity:0}
-  to{opacity:1}
-}
-/* 呼吸灯：Hero 徽章前的状态点 */
+/* ---------- 呼吸灯 / Hero 装饰（循环动画，与显隐无关） ---------- */
 @keyframes corpBreathe{
   0%,100%{opacity:1;transform:scale(1)}
   50%{opacity:.5;transform:scale(.72)}
 }
-/* Hero 背景光晕缓慢漂移 */
 @keyframes corpHaloDrift{
   0%,100%{transform:translate(-50%,-50%) scale(1)}
   50%{transform:translate(-50%,-50%) scale(1.1)}
 }
-/* Hero 底部条纹缓慢下移 */
 @keyframes corpFluteDrift{
   from{background-position:0 0}
   to{background-position:0 10px}
 }
 
 /* ==========================================================================
-   待入场状态：元素先隐藏，等 .corp-in-view 才播
+   显隐基态：隐藏 + 向下偏移，等待进入视口
+   渐进增强：只有 html.js 时才隐藏 —— JS 挂了内容依然可见
    ========================================================================== */
-.corp-home [data-corp-anim]{
+.js .corp-home [data-corp-anim]{
   opacity:0;
+  --corp-dur:.45s;
+  --corp-enter-dur:.62s;
+  --corp-dist:30px;
+  --corp-scale:1;
+  transform:translateY(var(--corp-dist)) scale(var(--corp-scale));
   will-change:opacity,transform;
+  /* 离开视口时的退场：延迟归零、匀速淡出 */
+  transition:opacity var(--corp-dur) ease,transform var(--corp-dur) ease;
+  transition-delay:0s;
 }
-.corp-home [data-corp-anim].corp-in-view{
-  animation-duration:.72s;
-  animation-timing-function:cubic-bezier(.34,1.4,.64,1);
-  animation-fill-mode:both;
+/* 进入视口：弹簧曲线入场 + 组内错峰 */
+.js .corp-home [data-corp-anim].corp-in-view{
   opacity:1;
+  transform:translateY(0) scale(1);
+  transition:opacity var(--corp-enter-dur) ease,
+             transform var(--corp-enter-dur) cubic-bezier(.34,1.4,.64,1);
+  transition-delay:var(--corp-d,0s);
 }
 
-/* ---------- 各元素的入场动画定义 ---------- */
-[data-corp-anim="badge"]{
-  animation-name:corpFadeUpSm;
-}
-[data-corp-anim="title"]{
-  animation-name:corpFadeUp;
-}
-[data-corp-anim="sub"]{
-  animation-name:corpFadeUp;
-}
-[data-corp-anim="actions"]{
-  animation-name:corpFadeUp;
-}
-[data-corp-anim="head"]{
-  animation-name:corpFadeUpSm;
-}
-[data-corp-anim="card"]{
-  animation-name:corpScaleInSoft;
-}
-[data-corp-anim="detail"]{
-  animation-name:corpFadeUp;
-}
-[data-corp-anim="about"]{
-  animation-name:corpFadeUp;
-}
-[data-corp-anim="news"]{
-  animation-name:corpFadeUpSm;
+/* 首屏（Hero）：稍短、位移稍小，避免第一眼就晃得太狠 */
+.js .corp-hero [data-corp-anim]{
+  --corp-dur:.4s;
+  --corp-enter-dur:.72s;
+  --corp-dist:22px;
 }
 
-/* 首屏（Hero）立即播放，不等滚动 */
-.corp-hero [data-corp-anim]{
-  animation-duration:.8s;
-  animation-delay:var(--corp-d,0s);
+/* ---------- 各元素的位移/缩放特性 ---------- */
+.js .corp-home [data-corp-anim="card"]{
+  --corp-scale:.94;
+}
+.js .corp-home [data-corp-anim="head"],
+.js .corp-home [data-corp-anim="news"]{
+  --corp-dist:18px;
 }
 
-/* ---------- Hero ---------- */
+/* ---------- Hero 装饰 ---------- */
 .corp-hero-badge::before{
   content:"";
   display:inline-block;
@@ -111,16 +87,14 @@
   vertical-align:middle;
   animation:corpBreathe 2.2s ease-in-out infinite;
 }
-/* 背景光晕缓慢呼吸 */
 .corp-hero-bg::before{
   animation:corpHaloDrift 9s ease-in-out infinite;
 }
-/* 底部条纹缓慢下移 */
 .corp-hero-bg::after{
   animation:corpFluteDrift 4s linear infinite;
 }
 
-/* 按钮 hover：回弹上浮 */
+/* ---------- 按钮 ---------- */
 .corp-btn{
   transition:transform .18s cubic-bezier(.4,0,.2,1),background .18s,border-color .18s,color .18s,box-shadow .18s;
 }
@@ -132,7 +106,6 @@
   transform:translateY(0) scale(.98);
   transition-duration:.08s;
 }
-/* 主按钮箭头微移 */
 .corp-btn.primary::after{
   content:"";
   display:inline-block;
@@ -145,7 +118,7 @@
 }
 .corp-btn.primary:hover::after{transform:translateX(3px)}
 
-/* ---------- 工具卡（错峰入场 + hover 微交互） ---------- */
+/* ---------- 工具卡 ---------- */
 .corp-card{
   transition:transform .18s cubic-bezier(.4,0,.2,1),box-shadow .18s,border-color .18s;
 }
@@ -158,14 +131,10 @@
   transform:scale(1.08) rotate(-4deg);
   background:color-mix(in srgb,var(--corp-accent) 18%,transparent);
 }
-.corp-card:hover .corp-card-link::after{
-  transform:translateX(4px);
-}
-/* 图标容器 */
+.corp-card:hover .corp-card-link::after{transform:translateX(4px)}
 .corp-card-icon{
   transition:transform .22s cubic-bezier(.34,1.4,.64,1),background .18s;
 }
-/* 卡片底部链接的箭头 */
 .corp-card-link{
   display:inline-flex;
   align-items:center;
@@ -190,7 +159,6 @@
   transform:translateY(-2px);
   border-color:color-mix(in srgb,var(--corp-accent) 32%,var(--corp-border));
 }
-/* 详解标题前的小竖线：hover 时展开 */
 .corp-detail-title{
   position:relative;
   padding-left:12px;
@@ -252,10 +220,10 @@
    无障碍：尊重系统的「减少动态效果」
    ========================================================================== */
 @media (prefers-reduced-motion:reduce){
-  .corp-home [data-corp-anim]{
-    animation:none!important;
+  .js .corp-home [data-corp-anim]{
     opacity:1!important;
     transform:none!important;
+    transition:none!important;
   }
   .corp-hero-badge::before,
   .corp-hero-bg::before,
