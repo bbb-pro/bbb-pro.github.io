@@ -145,7 +145,7 @@ body{color:var(--ct-fg)}
 .post-title,.post-header,.archive-title,.archive-list-title,
 .article-sort-title,.page-title,.home-title,.tag-title,.category-title,
 .recent-post-title,.search-result,.announcement-content{color:var(--ct-head)}
-.corp-hero-sub,.corp-card p,.corp-detail-text,.corp-about-text,
+.corp-hero-sub,.corp-card p,.corp-detail-text,
 .post-meta,.card-meta,.time,.site-info,.footer-inner{color:var(--ct-fg)}
 
 /* 侧边栏 / 抽屉面板跟随主题（Butterfly 默认写死 #1f1f1f）。

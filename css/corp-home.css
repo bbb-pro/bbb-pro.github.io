@@ -19,8 +19,7 @@
 .corp-detail{background:var(--card-bg);border:1px solid var(--corp-border);border-radius:14px;padding:22px 20px}
 .corp-detail-title{font-size:16px;margin:0 0 10px;color:var(--text-highlight-color)}
 .corp-detail-text{font-size:13.5px;line-height:1.9;color:var(--font-color);opacity:.86;margin:0}
-.corp-about{margin-top:22px;padding:22px 24px;border:1px dashed var(--corp-border);border-radius:14px}
-.corp-about-text{font-size:14px;line-height:1.9;color:var(--corp-muted);margin:0 0 12px}
+.corp-about{margin-top:22px;padding:16px 24px;border:1px dashed var(--corp-border);border-radius:14px;display:flex;align-items:center;justify-content:center}
 .corp-about-link{font-size:14px;font-weight:600;color:var(--corp-accent)}
 .corp-section-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:20px}
 .corp-section-title{font-size:24px;margin:0;color:var(--text-highlight-color)}
@@ -46,7 +45,7 @@
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--corp-accent);outline-offset:3px;border-radius:4px}
 
 /* ---- 无障碍：正文行长控制在 80 字符以内（中文字符按 2 倍宽度估算） ---- */
-.corp-detail-text,.corp-about-text{max-width:64ch}
+.corp-detail-text{max-width:64ch}
 
 /* ---- 无障碍：尊重系统的「减少动态效果」偏好 ---- */
 @media (prefers-reduced-motion:reduce){
