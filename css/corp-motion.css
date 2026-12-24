@@ -7,27 +7,28 @@
      · hover 缓动 transform .18s cubic-bezier(.4,0,.2,1)
      · hover 位移 translateY(-1px)（克制）；图标/小按钮 scale(1.08~1.12)
      · 呼吸灯     2.2s ease-in-out infinite，opacity 1→.55 + scale 1→.78
-     · 入场时长   .12s~.45s，从上到下错峰 60~80ms
      · reduced-motion 逐个降级为 none
 
-   本文件只加动效，不改任何 HTML 结构。
+   ⚠️ 触发方式：**滚动进入视口才播**（IntersectionObserver）。
+      首屏元素用 .corp-in-view 立即触发；下方区块滚到才播 ——
+      否则动画在视口外就已经播完，用户滚动过去看到的是静态终态。
    ========================================================================== */
 
 /* ---------- 入场动画基元 ---------- */
 @keyframes corpFadeUp{
-  from{opacity:0;transform:translateY(12px)}
+  from{opacity:0;transform:translateY(16px)}
   to{opacity:1;transform:translateY(0)}
 }
 @keyframes corpFadeUpSm{
-  from{opacity:0;transform:translateY(6px)}
+  from{opacity:0;transform:translateY(10px)}
   to{opacity:1;transform:translateY(0)}
 }
 @keyframes corpScaleIn{
-  from{opacity:0;transform:scale(.94)}
+  from{opacity:0;transform:scale(.92)}
   to{opacity:1;transform:scale(1)}
 }
 @keyframes corpScaleInSoft{
-  from{opacity:0;transform:scale(.97)}
+  from{opacity:0;transform:scale(.95)}
   to{opacity:1;transform:scale(1)}
 }
 @keyframes corpFadeIn{
@@ -37,16 +38,12 @@
 /* 呼吸灯：Hero 徽章前的状态点 */
 @keyframes corpBreathe{
   0%,100%{opacity:1;transform:scale(1)}
-  50%{opacity:.55;transform:scale(.78)}
-}
-/* 缓慢旋转：图标容器（只在 hover 时触发，平时静止） */
-@keyframes corpSpin{
-  to{transform:rotate(360deg)}
+  50%{opacity:.5;transform:scale(.72)}
 }
 /* Hero 背景光晕缓慢漂移 */
 @keyframes corpHaloDrift{
   0%,100%{transform:translate(-50%,-50%) scale(1)}
-  50%{transform:translate(-50%,-50%) scale(1.08)}
+  50%{transform:translate(-50%,-50%) scale(1.1)}
 }
 /* Hero 底部条纹缓慢下移 */
 @keyframes corpFluteDrift{
@@ -54,20 +51,56 @@
   to{background-position:0 10px}
 }
 
+/* ==========================================================================
+   待入场状态：元素先隐藏，等 .corp-in-view 才播
+   ========================================================================== */
+.corp-home [data-corp-anim]{
+  opacity:0;
+  will-change:opacity,transform;
+}
+.corp-home [data-corp-anim].corp-in-view{
+  animation-duration:.72s;
+  animation-timing-function:cubic-bezier(.34,1.4,.64,1);
+  animation-fill-mode:both;
+  opacity:1;
+}
+
+/* ---------- 各元素的入场动画定义 ---------- */
+[data-corp-anim="badge"]{
+  animation-name:corpFadeUpSm;
+}
+[data-corp-anim="title"]{
+  animation-name:corpFadeUp;
+}
+[data-corp-anim="sub"]{
+  animation-name:corpFadeUp;
+}
+[data-corp-anim="actions"]{
+  animation-name:corpFadeUp;
+}
+[data-corp-anim="head"]{
+  animation-name:corpFadeUpSm;
+}
+[data-corp-anim="card"]{
+  animation-name:corpScaleInSoft;
+}
+[data-corp-anim="detail"]{
+  animation-name:corpFadeUp;
+}
+[data-corp-anim="about"]{
+  animation-name:corpFadeUp;
+}
+[data-corp-anim="news"]{
+  animation-name:corpFadeUpSm;
+}
+
+/* 首屏（Hero）立即播放，不等滚动 */
+.corp-hero [data-corp-anim]{
+  animation-duration:.8s;
+  animation-delay:var(--corp-d,0s);
+}
+
 /* ---------- Hero ---------- */
-.corp-hero-badge{
-  animation:corpFadeUpSm .38s cubic-bezier(.34,1.4,.64,1) both;
-}
-.corp-hero-title{
-  animation:corpFadeUp .46s cubic-bezier(.34,1.4,.64,1) .06s both;
-}
-.corp-hero-sub{
-  animation:corpFadeUp .44s cubic-bezier(.34,1.4,.64,1) .13s both;
-}
-.corp-hero-actions{
-  animation:corpFadeUp .42s cubic-bezier(.34,1.4,.64,1) .2s both;
-}
-/* 徽章状态点：呼吸 */
 .corp-hero-badge::before{
   content:"";
   display:inline-block;
@@ -112,22 +145,10 @@
 }
 .corp-btn.primary:hover::after{transform:translateX(3px)}
 
-/* ---------- 区块标题 ---------- */
-.corp-section-head{
-  animation:corpFadeUpSm .4s cubic-bezier(.34,1.4,.64,1) both;
-}
-
 /* ---------- 工具卡（错峰入场 + hover 微交互） ---------- */
 .corp-card{
-  opacity:0;
-  animation:corpScaleInSoft .5s cubic-bezier(.34,1.4,.64,1) forwards;
   transition:transform .18s cubic-bezier(.4,0,.2,1),box-shadow .18s,border-color .18s;
 }
-.corp-card:nth-child(1){animation-delay:.08s}
-.corp-card:nth-child(2){animation-delay:.15s}
-.corp-card:nth-child(3){animation-delay:.22s}
-.corp-card:nth-child(4){animation-delay:.29s}
-
 .corp-card:hover{
   transform:translateY(-4px);
   border-color:color-mix(in srgb,var(--corp-accent) 40%,var(--corp-border));
@@ -163,14 +184,8 @@
 
 /* ---------- 工具详解卡 ---------- */
 .corp-detail{
-  opacity:0;
-  animation:corpFadeUp .5s cubic-bezier(.34,1.4,.64,1) forwards;
   transition:transform .18s cubic-bezier(.4,0,.2,1),border-color .18s,box-shadow .18s;
 }
-.corp-detail:nth-child(1){animation-delay:.06s}
-.corp-detail:nth-child(2){animation-delay:.13s}
-.corp-detail:nth-child(3){animation-delay:.2s}
-.corp-detail:nth-child(4){animation-delay:.27s}
 .corp-detail:hover{
   transform:translateY(-2px);
   border-color:color-mix(in srgb,var(--corp-accent) 32%,var(--corp-border));
@@ -197,7 +212,6 @@
 
 /* ---------- 关于块 ---------- */
 .corp-about{
-  animation:corpFadeUp .5s cubic-bezier(.34,1.4,.64,1) .3s both;
   transition:border-color .18s;
 }
 .corp-about:hover{border-color:color-mix(in srgb,var(--corp-accent) 30%,var(--corp-border))}
@@ -220,13 +234,8 @@
 
 /* ---------- 动态列表 ---------- */
 .corp-news-item{
-  opacity:0;
-  animation:corpFadeUpSm .42s cubic-bezier(.34,1.4,.64,1) forwards;
   transition:transform .18s cubic-bezier(.4,0,.2,1),background .18s,border-color .18s,padding-left .18s;
 }
-.corp-news-item:nth-child(2){animation-delay:.06s}
-.corp-news-item:nth-child(3){animation-delay:.13s}
-.corp-news-item:nth-child(4){animation-delay:.2s}
 .corp-news-item:hover{
   transform:translateX(4px);
   padding-left:14px;
@@ -239,17 +248,11 @@
 }
 .corp-news-item i{transition:transform .18s cubic-bezier(.4,0,.2,1),color .18s}
 
-/* ---------- 无障碍：尊重系统的「减少动态效果」 ---------- */
+/* ==========================================================================
+   无障碍：尊重系统的「减少动态效果」
+   ========================================================================== */
 @media (prefers-reduced-motion:reduce){
-  .corp-hero-badge,
-  .corp-hero-title,
-  .corp-hero-sub,
-  .corp-hero-actions,
-  .corp-section-head,
-  .corp-card,
-  .corp-detail,
-  .corp-about,
-  .corp-news-item{
+  .corp-home [data-corp-anim]{
     animation:none!important;
     opacity:1!important;
     transform:none!important;
